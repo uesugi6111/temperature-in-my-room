@@ -1,25 +1,7 @@
 {
   "unit": "hour",
-  "updated": "2026-12-09T04:57:11+09:00",
+  "updated": "2026-12-09T13:30:00+09:00",
   "points": [
-    {
-      "timestamp": "2026-09-10T05:00:00+09:00",
-      "temperature": 23.7,
-      "humidity": 68.0,
-      "count": 1
-    },
-    {
-      "timestamp": "2026-09-10T07:00:00+09:00",
-      "temperature": 23.6,
-      "humidity": 68.0,
-      "count": 1
-    },
-    {
-      "timestamp": "2026-09-10T09:00:00+09:00",
-      "temperature": 23.7,
-      "humidity": 67.0,
-      "count": 1
-    },
     {
       "timestamp": "2026-09-10T14:00:00+09:00",
       "temperature": 23.6,
@@ -2568,6 +2550,12 @@
       "timestamp": "2026-12-09T04:00:00+09:00",
       "temperature": 24.3,
       "humidity": 41.0,
+      "count": 1
+    },
+    {
+      "timestamp": "2026-12-09T13:00:00+09:00",
+      "temperature": 24.1,
+      "humidity": 40.0,
       "count": 1
     }
   ]
