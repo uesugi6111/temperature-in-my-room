@@ -28,3 +28,4 @@
 {"timestamp": "2026-12-15T02:15:52+09:00", "temperature": 23.8, "humidity": 34, "battery": 100}
 {"timestamp": "2026-12-15T22:22:10+09:00", "temperature": 23.6, "humidity": 26, "battery": 100}
 {"timestamp": "2026-12-16T15:41:28+09:00", "temperature": 23.6, "humidity": 27, "battery": 100}
+{"timestamp": "2026-12-17T02:35:00+09:00", "temperature": 23.7, "humidity": 29, "battery": 100}
