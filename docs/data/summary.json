@@ -1,13 +1,7 @@
 {
   "unit": "hour",
-  "updated": "2026-12-18T08:59:23+09:00",
+  "updated": "2026-12-18T13:13:34+09:00",
   "points": [
-    {
-      "timestamp": "2026-09-19T09:00:00+09:00",
-      "temperature": 23.4,
-      "humidity": 64.0,
-      "count": 1
-    },
     {
       "timestamp": "2026-09-19T13:00:00+09:00",
       "temperature": 23.4,
@@ -2298,6 +2292,12 @@
       "timestamp": "2026-12-18T08:00:00+09:00",
       "temperature": 23.4,
       "humidity": 34.0,
+      "count": 1
+    },
+    {
+      "timestamp": "2026-12-18T13:00:00+09:00",
+      "temperature": 23.6,
+      "humidity": 30.0,
       "count": 1
     }
   ]
