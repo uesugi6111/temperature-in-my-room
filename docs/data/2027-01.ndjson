@@ -4,3 +4,4 @@
 {"timestamp": "2027-01-01T19:39:34+09:00", "temperature": 24.6, "humidity": 20, "battery": 100}
 {"timestamp": "2027-01-02T03:30:44+09:00", "temperature": 24.4, "humidity": 17, "battery": 100}
 {"timestamp": "2027-01-02T09:08:25+09:00", "temperature": 24.1, "humidity": 17, "battery": 100}
+{"timestamp": "2027-01-02T14:57:46+09:00", "temperature": 24.1, "humidity": 17, "battery": 100}
